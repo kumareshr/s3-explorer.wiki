@@ -2,7 +2,7 @@ Welcome to the s3-explorer wiki!
 
 `usage: s3-explorer.py [-h] [-l] [-a]`
 
-            `AWS S3 bucket explorer open beta v1`
+            AWS S3 bucket explorer open beta v1
 
 
 `optional arguments:`
